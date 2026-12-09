@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الخدمة | نخبة الخليج</title>
+    <meta name="description" content="تفاصيل خدمات نخبة الخليج ومميزاتها، واطلب الخدمة مباشرة على واتساب.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="تفاصيل الخدمة | نخبة الخليج">
+    <meta property="og:description" content="تفاصيل خدمات نخبة الخليج ومميزاتها، واطلب الخدمة مباشرة على واتساب.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta name="theme-color" content="#0e2a25">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../images/logo.jpg" data-prefix="../" alt="نخبة الخليج" class="site-logo">
+                <span class="logo-text"><strong class="company-name">نخبة الخليج</strong><small>خدمات منزلية ومقاولات</small></span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../about.html">من نحن</a></li>
+                <li><a href="../services.html">خدماتنا</a></li>
+                <li><a href="../gallery.html">أعمالنا</a></li>
+                <li><a href="../consultation.html">احجز معاينة</a></li>
+                <li><a href="../contact.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" aria-label="القائمة"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <div class="sidebar">
+        <div class="close-sidebar" aria-label="إغلاق"><i class="fas fa-times"></i></div>
+        <ul>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../about.html">من نحن</a></li>
+                <li><a href="../services.html">خدماتنا</a></li>
+                <li><a href="../gallery.html">أعمالنا</a></li>
+                <li><a href="../consultation.html">احجز معاينة</a></li>
+                <li><a href="../contact.html">تواصل معنا</a></li>
+        </ul>
+    </div>
+
+    <section class="hero hero--page">
+        <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-tools"></i> خدماتنا</span>
+            <h1 id="serviceName">الخدمة</h1>
+        </div>
+    </section>
+
+    <section class="detail-wrap">
+        <div class="service-images">
+            <div class="watermark"><img id="serviceImg1" src="" alt=""></div>
+            <div class="watermark"><img id="serviceImg2" src="" alt=""></div>
+        </div>
+
+        <div class="service-content">
+            <h2 id="serviceTitle">عن الخدمة</h2>
+            <p id="serviceDesc"></p>
+
+            <h3>اللي هتاخده معانا:</h3>
+            <ul class="features-list" id="featuresList"></ul>
+
+            <div class="detail-cta">
+                <a href="#" class="btn whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i> اطلب الخدمة على واتساب</a>
+            </div>
+            <div class="form-container">
+            <h2>أو املأ طلب الخدمة</h2>
+            <p class="form-note"><i class="fas fa-lock"></i> بياناتك بتوصلنا مباشرة على واتساب ومش بنشاركها مع أي حد.</p>
+            <form id="bookingForm">
+                <input type="hidden" id="service-type" name="service-type">
+                <div class="form-group">
+                    <label for="name">الاسم</label>
+                    <input type="text" id="name" name="name" placeholder="اسمك الكريم" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">رقم الجوال</label>
+                    <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx" dir="ltr" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">المدينة</label>
+                    <input type="text" id="city" name="city" placeholder="الرياض، جدة، الدمام..." required>
+                </div>
+                <div class="form-group">
+                    <label for="details">تفاصيل الطلب</label>
+                    <textarea id="details" name="details" rows="5" placeholder="اكتب لنا المطلوب باختصار..." required></textarea>
+                </div>
+                <button type="submit" class="btn"><i class="fab fa-whatsapp"></i> أرسل الطلب على واتساب</button>
+            </form>
+        </div>
+
+            <div class="other-services">
+                <h3>خدمات تانية ممكن تحتاجها</h3>
+                <div id="otherServices"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 class="company-name">نخبة الخليج</h4>
+                <p>فريق متكامل لصيانة وتجديد البيوت والمنشآت في كل مدن المملكة. شغل نظيف، مواعيد مضبوطة، وضمان على اللي ننفذه.</p>
+                <div class="social-links">
+                    <a href="#" class="insta-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="tiktok-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="snap-link" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../about.html">من نحن</a></li>
+                <li><a href="../services.html">خدماتنا</a></li>
+                <li><a href="../gallery.html">أعمالنا</a></li>
+                <li><a href="../consultation.html">احجز معاينة</a></li>
+                <li><a href="../contact.html">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> <span class="phone-link" dir="ltr"></span></li>
+                    <li><i class="fab fa-whatsapp"></i> <span class="whatsapp-link" dir="ltr"></span></li>
+                    <li><i class="fas fa-map-marker-alt"></i> جميع مدن المملكة العربية السعودية</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>وعدنا لك</h4>
+                <p>نشتغل في بيتك كأنه بيتنا: نحترم وقتك، نحافظ على نظافة المكان، ومنسلّمش غير شغل إحنا راضيين عنه.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            جميع الحقوق محفوظة &copy; <span class="year">2026</span> <span class="company-name">نخبة الخليج</span>
+        </div>
+    </footer>
+
+    <div class="floating-btns">
+        <a href="#" class="whatsapp-btn whatsapp-link" target="_blank" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="call-btn phone-link" aria-label="اتصال"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <script src="../js/config.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const id = new URLSearchParams(location.search).get('id') || siteConfig.services[0].id;
+            const s = siteConfig.services.find(x => x.id === id) || siteConfig.services[0];
+            document.title = `${s.name} | ${siteConfig.companyName}`;
+            document.getElementById('serviceName').textContent = s.name;
+            document.getElementById('serviceTitle').textContent = `عن خدمة ${s.name}`;
+            document.getElementById('serviceDesc').textContent = s.description;
+            document.getElementById('serviceImg1').src = s.image1;
+            document.getElementById('serviceImg1').alt = s.name;
+            document.getElementById('serviceImg2').src = s.image2;
+            document.getElementById('serviceImg2').alt = s.name;
+            document.getElementById('service-type').value = s.name;
+            document.getElementById('featuresList').innerHTML = s.features.map(f => `<li><i class="fas fa-check-circle"></i> ${f}</li>`).join('');
+            document.getElementById('otherServices').innerHTML = siteConfig.services.filter(x => x.id !== s.id)
+                .map(x => `<a href="service-detail.html?id=${x.id}">${x.name}</a>`).join('');
+        });
+    </script>
+    <script src="../js/main.js"></script>
+    <script src="../js/effects.js"></script>
+</body>
+</html>
