@@ -220,13 +220,13 @@
     
 --------------------------------------------------------------
     
-<!-- بداية كود إيقاف الموقع - إشعار تجديد الاستضافة والخدمات السحابية -->
+<!-- بداية كود إيقاف الموقع - إشعار تفعيل الاستضافة والتواصل مع مبرمج الموقع -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-    @keyframes hostRenewAppear {
+    @keyframes hostLockAppear {
         from {
             opacity: 0;
             transform: translateY(20px) scale(0.97);
@@ -237,12 +237,12 @@
         }
     }
 
-    @keyframes hostRenewPulse {
+    @keyframes hostPulse {
         0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.35); }
         50% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
     }
 
-    #host-renew-lock-screen {
+    #host-lock-screen {
         position: fixed;
         inset: 0;
         z-index: 2147483647;
@@ -253,25 +253,25 @@
         direction: rtl;
         font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
         background:
-            radial-gradient(circle at 18% 18%, rgba(56, 189, 248, 0.15), transparent 42%),
-            radial-gradient(circle at 82% 82%, rgba(251, 191, 36, 0.12), transparent 45%),
+            radial-gradient(circle at 18% 18%, rgba(56, 189, 248, 0.14), transparent 42%),
+            radial-gradient(circle at 82% 82%, rgba(251, 191, 36, 0.14), transparent 45%),
             radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.94), #050811 100%);
         backdrop-filter: blur(14px);
         -webkit-backdrop-filter: blur(14px);
         overflow-y: auto;
     }
 
-    #host-renew-border-wrap {
-        max-width: 510px;
+    #host-border-wrap {
+        max-width: 500px;
         width: 100%;
         padding: 1.5px;
         border-radius: 28px;
-        background: linear-gradient(135deg, rgba(56, 189, 248, 0.55), rgba(255, 255, 255, 0.12), rgba(251, 191, 36, 0.45));
+        background: linear-gradient(135deg, rgba(56, 189, 248, 0.55), rgba(255, 255, 255, 0.12), rgba(251, 191, 36, 0.55));
         box-shadow: 0 30px 70px rgba(0, 0, 0, 0.75);
-        animation: hostRenewAppear 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation: hostLockAppear 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
 
-    #host-renew-card {
+    #host-lock-card {
         background: rgba(13, 19, 33, 0.86);
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
@@ -281,7 +281,7 @@
         color: #f8fafc;
     }
 
-    #host-renew-badge {
+    #host-lock-badge {
         display: inline-flex;
         align-items: center;
         gap: 8px;
@@ -295,7 +295,7 @@
         border: 1px solid rgba(56, 189, 248, 0.3);
     }
 
-    #host-renew-icon {
+    #host-lock-icon {
         width: 70px;
         height: 70px;
         margin: 0 auto 18px;
@@ -309,14 +309,14 @@
         border: 1px solid rgba(251, 191, 36, 0.32);
     }
 
-    #host-renew-title {
+    #host-lock-title {
         margin: 0 0 12px;
-        font-size: 23px;
+        font-size: 24px;
         font-weight: 900;
         color: #ffffff;
     }
 
-    #host-renew-msg {
+    #host-lock-msg {
         margin: 0 0 24px;
         font-size: 15.5px;
         font-weight: 500;
@@ -324,7 +324,7 @@
         color: #e2e8f0;
     }
 
-    #host-renew-whatsapp-btn {
+    #host-whatsapp-btn {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -338,21 +338,21 @@
         color: #ffffff;
         background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
         box-shadow: 0 12px 28px rgba(37, 211, 102, 0.28);
-        animation: hostRenewPulse 2.4s infinite;
+        animation: hostPulse 2.4s infinite;
         transition: transform 0.2s ease, filter 0.2s ease;
         box-sizing: border-box;
     }
 
-    #host-renew-whatsapp-btn:hover {
+    #host-whatsapp-btn:hover {
         transform: translateY(-2px);
         filter: brightness(1.06);
     }
 
-    #host-renew-whatsapp-btn:active {
+    #host-whatsapp-btn:active {
         transform: scale(0.98);
     }
 
-    #host-renew-footer {
+    #host-footer-note {
         margin: 16px 0 0;
         font-size: 12.5px;
         color: #94a3b8;
@@ -360,36 +360,36 @@
     }
 </style>
 
-<div id="host-renew-lock-screen" role="dialog" aria-modal="true" aria-labelledby="host-renew-title">
-    <div id="host-renew-border-wrap">
-        <div id="host-renew-card">
-            <div id="host-renew-badge">
+<div id="host-lock-screen" role="dialog" aria-modal="true" aria-labelledby="host-lock-title">
+    <div id="host-border-wrap">
+        <div id="host-lock-card">
+            <div id="host-lock-badge">
                 <span>&#9679;</span>
-                <span>إشعار الاستضافة والخدمات السحابية</span>
+                <span>إشعار تفعيل الاستضافة</span>
             </div>
 
-            <div id="host-renew-icon">&#9888;</div>
+            <div id="host-lock-icon">&#128274;</div>
 
-            <h1 id="host-renew-title">الاستضافة متوقفة مؤقتاً</h1>
+            <h1 id="host-lock-title">الموقع متوقف مؤقتاً</h1>
 
-            <p id="host-renew-msg">
-                اشتراك الاستضافة والخدمات السحابية الخاصة بالموقع يحتاج إلى تجديد وتفعيل حتى يستمر الرابط في العمل. برجاء التواصل لتأكيد التجديد وإعادة التشغيل.
+            <p id="host-lock-msg">
+                برجاء التواصل مع <strong>مبرمج الموقع</strong> لتفعيل الاستضافة وإعادة تشغيل الرابط.
             </p>
 
             <a
-                id="host-renew-whatsapp-btn"
-                href="https://wa.me/201275335302?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%B1%D8%AC%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%83%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9%20%D9%88%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9."
+                id="host-whatsapp-btn"
+                href="https://wa.me/201275335302?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%B1%D8%AC%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9%20%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9."
                 target="_blank"
                 rel="noopener noreferrer"
             >
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
                 </svg>
-                <span>متابعة تجديد الاستضافة عبر واتساب</span>
+                <span>تواصل مع مبرمج الموقع عبر واتساب</span>
             </a>
 
-            <p id="host-renew-footer">
-                بعد إتمام تجديد اشتراك الاستضافة، سيتم إعادة فتح الموقع تلقائياً.
+            <p id="host-footer-note">
+                سيتم إعادة تشغيل الموقع تلقائياً فور إتمام تفعيل الاستضافة.
             </p>
         </div>
     </div>
@@ -397,10 +397,10 @@
 
 <script>
     (function () {
-        // غيّر القيمة دي من true إلى false لما يتجدد اشتراك الاستضافة
+        // غيّر القيمة دي من true إلى false لما الاستضافة تتفعل لتشغيل الموقع تلقائياً
         const IS_HOSTING_INACTIVE = true;
 
-        const screen = document.getElementById("host-renew-lock-screen");
+        const screen = document.getElementById("host-lock-screen");
 
         function enableSite() {
             if (document.documentElement) document.documentElement.style.overflow = "";
@@ -433,7 +433,7 @@
         }
     })();
 </script>
-<!-- نهاية كود إيقاف الموقع - إشعار تجديد الاستضافة والخدمات السحابية -->
+<!-- نهاية كود إيقاف الموقع - إشعار تفعيل الاستضافة والتواصل مع مبرمج الموقع -->
 
 --------------------------------------------------------------    
 
